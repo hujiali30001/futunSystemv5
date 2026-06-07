@@ -1,0 +1,26 @@
+# PostgreSQL data and binaries
+pgdata/
+pgsql/
+postgresql-*.zip
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+*.db
+furun_dev.db
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+# Environment
+.env
+venv/
+env/
+# Docker
+*.log
+# OS
+.DS_Store
+Thumbs.db
